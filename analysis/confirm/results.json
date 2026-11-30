@@ -1,0 +1,818 @@
+{
+ "dataset": "dataset-v1",
+ "seed": 20261129,
+ "bootstrap_reps": 10000,
+ "H1": {
+  "all / main": {
+   "n": 351,
+   "by_decade": [
+    {
+     "decade": "1970-1979",
+     "n": 50,
+     "median": 0.001,
+     "mean": 0.0579,
+     "over_10pct": 0.14
+    },
+    {
+     "decade": "1980-1989",
+     "n": 50,
+     "median": 0.002,
+     "mean": 0.0102,
+     "over_10pct": 0.02
+    },
+    {
+     "decade": "1990-1999",
+     "n": 50,
+     "median": 0.0,
+     "mean": 0.0529,
+     "over_10pct": 0.08
+    },
+    {
+     "decade": "2000-2009",
+     "n": 55,
+     "median": 0.001,
+     "mean": 0.0719,
+     "over_10pct": 0.145
+    },
+    {
+     "decade": "2010-2019",
+     "n": 88,
+     "median": 0.001,
+     "mean": 0.0504,
+     "over_10pct": 0.068
+    },
+    {
+     "decade": "2020-2025",
+     "n": 58,
+     "median": 0.0025,
+     "mean": 0.1644,
+     "over_10pct": 0.241
+    }
+   ],
+   "early": {
+    "n": 100,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.002
+    ]
+   },
+   "late": {
+    "n": 146,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.003
+    ]
+   },
+   "doubled": false,
+   "intervals_overlap": true,
+   "supported": false
+  },
+  "all / low": {
+   "n": 351,
+   "by_decade": [
+    {
+     "decade": "1970-1979",
+     "n": 50,
+     "median": 0.001,
+     "mean": 0.0545,
+     "over_10pct": 0.14
+    },
+    {
+     "decade": "1980-1989",
+     "n": 50,
+     "median": 0.002,
+     "mean": 0.0099,
+     "over_10pct": 0.02
+    },
+    {
+     "decade": "1990-1999",
+     "n": 50,
+     "median": 0.0,
+     "mean": 0.0512,
+     "over_10pct": 0.08
+    },
+    {
+     "decade": "2000-2009",
+     "n": 55,
+     "median": 0.001,
+     "mean": 0.0703,
+     "over_10pct": 0.127
+    },
+    {
+     "decade": "2010-2019",
+     "n": 88,
+     "median": 0.001,
+     "mean": 0.0489,
+     "over_10pct": 0.068
+    },
+    {
+     "decade": "2020-2025",
+     "n": 58,
+     "median": 0.0025,
+     "mean": 0.1614,
+     "over_10pct": 0.241
+    }
+   ],
+   "early": {
+    "n": 100,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.002
+    ]
+   },
+   "late": {
+    "n": 146,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.003
+    ]
+   },
+   "doubled": false,
+   "intervals_overlap": true,
+   "supported": false
+  },
+  "all / high": {
+   "n": 351,
+   "by_decade": [
+    {
+     "decade": "1970-1979",
+     "n": 50,
+     "median": 0.003,
+     "mean": 0.0634,
+     "over_10pct": 0.14
+    },
+    {
+     "decade": "1980-1989",
+     "n": 50,
+     "median": 0.007,
+     "mean": 0.0186,
+     "over_10pct": 0.02
+    },
+    {
+     "decade": "1990-1999",
+     "n": 50,
+     "median": 0.0035,
+     "mean": 0.0584,
+     "over_10pct": 0.1
+    },
+    {
+     "decade": "2000-2009",
+     "n": 55,
+     "median": 0.006,
+     "mean": 0.0782,
+     "over_10pct": 0.182
+    },
+    {
+     "decade": "2010-2019",
+     "n": 88,
+     "median": 0.004,
+     "mean": 0.056,
+     "over_10pct": 0.08
+    },
+    {
+     "decade": "2020-2025",
+     "n": 58,
+     "median": 0.012,
+     "mean": 0.171,
+     "over_10pct": 0.259
+    }
+   ],
+   "early": {
+    "n": 100,
+    "median": 0.005,
+    "ci": [
+     0.0035,
+     0.009
+    ]
+   },
+   "late": {
+    "n": 146,
+    "median": 0.0045000000000000005,
+    "ci": [
+     0.003,
+     0.0085
+    ]
+   },
+   "doubled": false,
+   "intervals_overlap": true,
+   "supported": false
+  },
+  "all / local only": {
+   "n": 351,
+   "by_decade": [
+    {
+     "decade": "1970-1979",
+     "n": 50,
+     "median": 0.0,
+     "mean": 0.0556,
+     "over_10pct": 0.12
+    },
+    {
+     "decade": "1980-1989",
+     "n": 50,
+     "median": 0.0,
+     "mean": 0.0066,
+     "over_10pct": 0.0
+    },
+    {
+     "decade": "1990-1999",
+     "n": 50,
+     "median": 0.0,
+     "mean": 0.0444,
+     "over_10pct": 0.04
+    },
+    {
+     "decade": "2000-2009",
+     "n": 55,
+     "median": 0.0,
+     "mean": 0.0691,
+     "over_10pct": 0.127
+    },
+    {
+     "decade": "2010-2019",
+     "n": 88,
+     "median": 0.0,
+     "mean": 0.0476,
+     "over_10pct": 0.068
+    },
+    {
+     "decade": "2020-2025",
+     "n": 58,
+     "median": 0.0,
+     "mean": 0.1623,
+     "over_10pct": 0.241
+    }
+   ],
+   "early": {
+    "n": 100,
+    "median": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "late": {
+    "n": 146,
+    "median": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "doubled": false,
+   "intervals_overlap": true,
+   "supported": false
+  },
+  "English-original / main": {
+   "n": 335,
+   "by_decade": [
+    {
+     "decade": "1970-1979",
+     "n": 48,
+     "median": 0.0005,
+     "mean": 0.0206,
+     "over_10pct": 0.104
+    },
+    {
+     "decade": "1980-1989",
+     "n": 50,
+     "median": 0.002,
+     "mean": 0.0102,
+     "over_10pct": 0.02
+    },
+    {
+     "decade": "1990-1999",
+     "n": 48,
+     "median": 0.0,
+     "mean": 0.0138,
+     "over_10pct": 0.042
+    },
+    {
+     "decade": "2000-2009",
+     "n": 54,
+     "median": 0.001,
+     "mean": 0.0549,
+     "over_10pct": 0.13
+    },
+    {
+     "decade": "2010-2019",
+     "n": 84,
+     "median": 0.001,
+     "mean": 0.0177,
+     "over_10pct": 0.036
+    },
+    {
+     "decade": "2020-2025",
+     "n": 51,
+     "median": 0.001,
+     "mean": 0.0676,
+     "over_10pct": 0.137
+    }
+   ],
+   "early": {
+    "n": 98,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.002
+    ]
+   },
+   "late": {
+    "n": 135,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.003
+    ]
+   },
+   "doubled": false,
+   "intervals_overlap": true,
+   "supported": false
+  },
+  "without other cuts / main": {
+   "n": 343,
+   "by_decade": [
+    {
+     "decade": "1970-1979",
+     "n": 47,
+     "median": 0.001,
+     "mean": 0.0422,
+     "over_10pct": 0.128
+    },
+    {
+     "decade": "1980-1989",
+     "n": 49,
+     "median": 0.002,
+     "mean": 0.0104,
+     "over_10pct": 0.02
+    },
+    {
+     "decade": "1990-1999",
+     "n": 47,
+     "median": 0.0,
+     "mean": 0.054,
+     "over_10pct": 0.064
+    },
+    {
+     "decade": "2000-2009",
+     "n": 54,
+     "median": 0.001,
+     "mean": 0.0732,
+     "over_10pct": 0.148
+    },
+    {
+     "decade": "2010-2019",
+     "n": 88,
+     "median": 0.001,
+     "mean": 0.0504,
+     "over_10pct": 0.068
+    },
+    {
+     "decade": "2020-2025",
+     "n": 58,
+     "median": 0.0025,
+     "mean": 0.1644,
+     "over_10pct": 0.241
+    }
+   ],
+   "early": {
+    "n": 96,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.003
+    ]
+   },
+   "late": {
+    "n": 146,
+    "median": 0.001,
+    "ci": [
+     0.0,
+     0.003
+    ]
+   },
+   "doubled": false,
+   "intervals_overlap": true,
+   "supported": false
+  }
+ },
+ "H2": {
+  "main / 1+ min": {
+   "n": 77,
+   "under_5pct": 21,
+   "share": 0.273,
+   "ci": [
+    0.1818,
+    0.3766
+   ],
+   "supported": false
+  },
+  "low / 1+ min": {
+   "n": 77,
+   "under_5pct": 21,
+   "share": 0.273,
+   "ci": [
+    0.1818,
+    0.3766
+   ],
+   "supported": false
+  },
+  "high / 1+ min": {
+   "n": 77,
+   "under_5pct": 18,
+   "share": 0.234,
+   "ci": [
+    0.1429,
+    0.3377
+   ],
+   "supported": false
+  },
+  "local only / 1+ min": {
+   "n": 77,
+   "under_5pct": 30,
+   "share": 0.39,
+   "ci": [
+    0.2857,
+    0.4935
+   ],
+   "supported": false
+  },
+  "main / 10+ s": {
+   "n": 133,
+   "under_5pct": 77,
+   "share": 0.579,
+   "ci": [
+    0.4962,
+    0.6617
+   ],
+   "supported": true
+  },
+  "main / any": {
+   "n": 208,
+   "under_5pct": 152,
+   "share": 0.731,
+   "ci": [
+    0.6683,
+    0.7885
+   ],
+   "supported": true
+  }
+ },
+ "H3": {
+  "n": 20,
+  "films": [
+   {
+    "title": "Julia",
+    "year": 1977,
+    "translated": 0.487,
+    "tagged": 0.184,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "Witness",
+    "year": 1985,
+    "translated": 0.0,
+    "tagged": 0.078,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "Moonstruck",
+    "year": 1987,
+    "translated": 1.0,
+    "tagged": 0.0,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "Dances with Wolves",
+    "year": 1990,
+    "translated": 0.023,
+    "tagged": 0.157,
+    "track": "2-eng.srt"
+   },
+   {
+    "title": "Braveheart",
+    "year": 1995,
+    "translated": 0.059,
+    "tagged": 0.141,
+    "track": "2-eng.srt"
+   },
+   {
+    "title": "Lost in Translation",
+    "year": 2003,
+    "translated": 0.367,
+    "tagged": 0.248,
+    "track": "2-eng.srt"
+   },
+   {
+    "title": "Babel",
+    "year": 2006,
+    "translated": 0.082,
+    "tagged": 0.1,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "translated": 0.025,
+    "tagged": 0.0,
+    "track": "2-eng.srt"
+   },
+   {
+    "title": "A Serious Man",
+    "year": 2009,
+    "translated": 0.0,
+    "tagged": 0.056,
+    "track": "2-eng.srt"
+   },
+   {
+    "title": "Midnight in Paris",
+    "year": 2011,
+    "translated": 0.107,
+    "tagged": 0.0,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "The Revenant",
+    "year": 2015,
+    "translated": 0.965,
+    "tagged": 0.035,
+    "track": "4-eng.srt"
+   },
+   {
+    "title": "Lion",
+    "year": 2016,
+    "translated": 0.974,
+    "tagged": 0.0,
+    "track": "2-eng.srt"
+   },
+   {
+    "title": "The Shape of Water",
+    "year": 2017,
+    "translated": 0.0,
+    "tagged": 0.0,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "Black Panther",
+    "year": 2018,
+    "translated": 0.608,
+    "tagged": 0.0,
+    "track": "2-eng-forced.srt"
+   },
+   {
+    "title": "Past Lives",
+    "year": 2023,
+    "translated": 0.665,
+    "tagged": 0.0,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "Poor Things",
+    "year": 2023,
+    "translated": 0.46,
+    "tagged": 0.19,
+    "track": "3-eng.srt"
+   },
+   {
+    "title": "The Zone of Interest",
+    "year": 2023,
+    "translated": 0.013,
+    "tagged": 0.149,
+    "track": "3-eng-sdh.srt"
+   },
+   {
+    "title": "Conclave",
+    "year": 2024,
+    "translated": 0.806,
+    "tagged": 0.036,
+    "track": "4-eng.srt"
+   },
+   {
+    "title": "One Battle After Another",
+    "year": 2025,
+    "translated": 0.376,
+    "tagged": 0.155,
+    "track": "6-eng.srt"
+   },
+   {
+    "title": "Marty Supreme",
+    "year": 2025,
+    "translated": 0.144,
+    "tagged": 0.096,
+    "track": "2-eng-sdh.srt"
+   }
+  ],
+  "1970-1999": {
+   "n": 5,
+   "median_translated": 0.059,
+   "median_translated_ci": [
+    0.0,
+    1.0
+   ],
+   "median_tagged": 0.141,
+   "any_tag": 0.8
+  },
+  "2000-2025": {
+   "n": 15,
+   "median_translated": 0.367,
+   "median_translated_ci": [
+    0.025,
+    0.665
+   ],
+   "median_tagged": 0.036,
+   "any_tag": 0.6
+  }
+ },
+ "H4": {
+  "h4a": {
+   "listed": 408,
+   "under_1_min": 321,
+   "share": 0.787,
+   "supported": true,
+   "listed_whisper_cannot_name": 43,
+   "names_whisper_cannot_name": [
+    "Akan",
+    "American Sign",
+    "American Sign Language",
+    "Ancient (to 1453)",
+    "Berber languages",
+    "British Sign Language",
+    "Gaelic",
+    "Greenlandic",
+    "Guarani",
+    "Irish Gaelic",
+    "Japanese Sign Language",
+    "Korean Sign Language",
+    "Kurdish",
+    "Mixtec",
+    "Nama",
+    "Nyanja",
+    "Old English",
+    "Osage",
+    "Pawnee",
+    "Quenya",
+    "Serbo-Croatian",
+    "Shoshoni",
+    "Sicilian",
+    "Sindarin",
+    "Sioux",
+    "Sotho",
+    "Tok Pisin",
+    "Xhosa",
+    "Zulu"
+   ]
+  },
+  "h4b": {
+   "films": [],
+   "supported": false
+  },
+  "unlisted_heard_over_1_min": []
+ },
+ "H5": {
+  "n": 77,
+  "median_first_fifth": 0.204,
+  "median_ci": [
+   0.1639,
+   0.2371
+  ],
+  "over_half": 0.052,
+  "over_half_ci": [
+   0.013,
+   0.1039
+  ],
+  "over_fifth": 0.506,
+  "over_fifth_ci": [
+   0.3896,
+   0.6234
+  ],
+  "pooled": 0.215,
+  "supported_as_written": false,
+  "before_2000": {
+   "n": 30,
+   "median": 0.182,
+   "ci": [
+    0.1145,
+    0.2546
+   ],
+   "over_fifth": 0.433
+  },
+  "from_2000": {
+   "n": 47,
+   "median": 0.226,
+   "ci": [
+    0.1639,
+    0.2438
+   ],
+   "over_fifth": 0.553
+  }
+ },
+ "H5 sensitivity": {
+  "high": {
+   "n": 91,
+   "median_first_fifth": 0.226,
+   "over_half": 0.077
+  },
+  "local only": {
+   "n": 66,
+   "median_first_fifth": 0.191,
+   "over_half": 0.015
+  },
+  "without other cuts": {
+   "n": 75,
+   "median_first_fifth": 0.212,
+   "over_half": 0.053
+  }
+ },
+ "accuracy_by_decade": [
+  {
+   "decade": "1970-1979",
+   "median_uncertain_share": 0.0021
+  },
+  {
+   "decade": "1980-1989",
+   "median_uncertain_share": 0.0042
+  },
+  {
+   "decade": "1990-1999",
+   "median_uncertain_share": 0.0022
+  },
+  {
+   "decade": "2000-2009",
+   "median_uncertain_share": 0.0027
+  },
+  {
+   "decade": "2010-2019",
+   "median_uncertain_share": 0.0022
+  },
+  {
+   "decade": "2020-2025",
+   "median_uncertain_share": 0.0034
+  }
+ ],
+ "hand_label_agreement_by_decade": {
+  "1970-1979": {
+   "films": 6,
+   "clear": 71,
+   "agree": 68,
+   "heard_not_english": 30,
+   "caught_not_english": 27,
+   "missed_via_judges": 3,
+   "uncertain_heard": 3,
+   "uncertain_not_english": 1
+  },
+  "1980-1989": {
+   "films": 2,
+   "clear": 25,
+   "agree": 24,
+   "heard_not_english": 10,
+   "caught_not_english": 9,
+   "missed_via_judges": 1,
+   "uncertain_heard": 2,
+   "uncertain_not_english": 2
+  },
+  "1990-1999": {
+   "films": 2,
+   "clear": 20,
+   "agree": 18,
+   "heard_not_english": 9,
+   "caught_not_english": 7,
+   "missed_via_judges": 1,
+   "uncertain_heard": 6,
+   "uncertain_not_english": 6
+  },
+  "2000-2009": {
+   "films": 4,
+   "clear": 122,
+   "agree": 118,
+   "heard_not_english": 45,
+   "caught_not_english": 42,
+   "missed_via_judges": 3,
+   "uncertain_heard": 6,
+   "uncertain_not_english": 5
+  },
+  "2010-2019": {
+   "films": 2,
+   "clear": 23,
+   "agree": 22,
+   "heard_not_english": 9,
+   "caught_not_english": 8,
+   "missed_via_judges": 1,
+   "uncertain_heard": 4,
+   "uncertain_not_english": 3
+  },
+  "2020-2025": {
+   "films": 2,
+   "clear": 27,
+   "agree": 25,
+   "heard_not_english": 14,
+   "caught_not_english": 14,
+   "missed_via_judges": 0,
+   "uncertain_heard": 0,
+   "uncertain_not_english": 0
+  }
+ }
+}

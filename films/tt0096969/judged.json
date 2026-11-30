@@ -1,0 +1,97 @@
+{
+ "judges": [
+  "~google/gemini-pro-latest",
+  "thinkingmachines/inkling",
+  "meta/muse-spark-open"
+ ],
+ "windows": [
+  {
+   "start": 1359.5,
+   "end": 1362.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 3006.2,
+   "end": 3007.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "error:JSONDecodeError"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 3136.0,
+   "end": 3137.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "hi",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 4913.9,
+   "end": 4917.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "pl",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 6176.4,
+   "end": 6180.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "es",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "other:unknown"
+   },
+   "judged": "es"
+  },
+  {
+   "start": 6260.3,
+   "end": 6261.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ru",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 6522.8,
+   "end": 6523.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "other:unclear",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 7913.7,
+   "end": 7915.0,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  }
+ ]
+}

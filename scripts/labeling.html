@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Babel Strip labels</title>
+<style>
+  :root { --bg: #fafaf7; --fg: #1d1d1b; --muted: #6b6b66; --line: #ddddd6; --accent: #2f5fd0; --chip: #efefea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ececea; --muted: #9a9a94; --line: #34342f; --accent: #7aa2ff; --chip: #262624; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 system-ui, -apple-system, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.lead { color: var(--muted); margin: 0 0 24px; }
+  .progress { height: 6px; background: var(--chip); border-radius: 3px; overflow: hidden; margin-bottom: 8px; }
+  .progress div { height: 100%; background: var(--accent); width: 0; }
+  .count { color: var(--muted); font-size: 14px; margin-bottom: 24px; font-variant-numeric: tabular-nums; }
+  audio { width: 100%; margin-bottom: 20px; }
+  .choices { display: grid; gap: 8px; }
+  button { font: inherit; color: var(--fg); background: var(--chip); border: 1px solid var(--line); border-radius: 8px;
+           padding: 12px 14px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; min-height: 48px; }
+  button:hover { border-color: var(--accent); }
+  button.picked { border-color: var(--accent); outline: 2px solid var(--accent); }
+  kbd { color: var(--muted); font: 14px ui-monospace, monospace; }
+  .nav { display: flex; gap: 8px; margin-top: 20px; }
+  .nav button { flex: 1; justify-content: center; }
+  .done { display: none; }
+  .note { background: var(--chip); border-left: 3px solid var(--accent); padding: 10px 12px; border-radius: 4px; }
+  .note:empty { display: none; }
+  .help { color: var(--muted); font-size: 14px; margin-top: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Which language is this?</h1>
+  <p class="lead">Listen, then pick. Clips are short and out of order. When in doubt, "Can't tell" is a fine answer.</p>
+  <div class="progress"><div id="bar"></div></div>
+  <div class="count" id="count"></div>
+  <section id="labeling">
+    <p class="note" id="note"></p>
+    <audio id="player" controls autoplay></audio>
+    <div class="choices" id="choices"></div>
+    <div class="nav">
+      <button id="back">Back <kbd>←</kbd></button>
+      <button id="replay">Replay <kbd>space</kbd></button>
+    </div>
+  </section>
+  <section class="done" id="done"><p>All clips labeled. Download the labels and tell Claude where the file is.</p></section>
+  <div class="nav"><button id="download">Download labels</button></div>
+  <p class="help">Keys: 1–5 to pick, space to replay, ← to go back. Your answers are saved in this browser as you go.</p>
+</main>
+<script>
+const ITEMS = /*ITEMS*/[];
+const CHOICES = [["en", "English"], ["other", "Not English"], ["mixed", "Both in one clip"], ["none", "No speech"], ["unsure", "Can't tell"]];
+const KEY = "/*KEY*/babel-strip-labels";
+let labels = {};
+try { labels = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+let index = Math.max(0, ITEMS.findIndex(item => !labels[item.id]));
+if (ITEMS.every(item => labels[item.id])) index = ITEMS.length;
+const player = document.getElementById("player");
+
+function save() { try { localStorage.setItem(KEY, JSON.stringify(labels)); } catch (e) {} }
+
+function render() {
+  const labeled = ITEMS.filter(item => labels[item.id]).length;
+  document.getElementById("bar").style.width = (100 * labeled / ITEMS.length) + "%";
+  document.getElementById("count").textContent = `${labeled} of ${ITEMS.length} labeled`;
+  const finished = index >= ITEMS.length;
+  document.getElementById("labeling").style.display = finished ? "none" : "";
+  document.getElementById("done").style.display = finished ? "block" : "none";
+  if (finished) return;
+  const item = ITEMS[index];
+  if (!player.src.endsWith(item.clip)) player.src = item.clip;
+  document.getElementById("note").textContent = item.note || "";
+  const box = document.getElementById("choices");
+  box.innerHTML = "";
+  CHOICES.forEach(([value, text], i) => {
+    const button = document.createElement("button");
+    button.innerHTML = `<span>${text}</span><kbd>${i + 1}</kbd>`;
+    if (labels[item.id] === value) button.className = "picked";
+    button.onclick = () => pick(value);
+    box.appendChild(button);
+  });
+}
+
+function pick(value) {
+  labels[ITEMS[index].id] = value;
+  save();
+  index = ITEMS.findIndex((item, i) => i > index && !labels[item.id]);
+  if (index < 0) index = ITEMS.findIndex(item => !labels[item.id]);
+  if (index < 0) index = ITEMS.length;
+  render();
+}
+
+document.getElementById("back").onclick = () => { if (index > 0) { index--; render(); } };
+document.getElementById("replay").onclick = () => { player.currentTime = 0; player.play(); };
+document.getElementById("download").onclick = () => {
+  const rows = ITEMS.filter(item => labels[item.id]).map(item => ({ ...item, heard: labels[item.id] }));
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(rows, null, 1)], { type: "application/json" }));
+  link.download = "labels.json";
+  link.click();
+};
+document.addEventListener("keydown", event => {
+  if (event.key >= "1" && event.key <= "5" && index < ITEMS.length) pick(CHOICES[+event.key - 1][0]);
+  else if (event.key === " ") { event.preventDefault(); document.getElementById("replay").click(); }
+  else if (event.key === "ArrowLeft") document.getElementById("back").click();
+});
+render();
+</script>
+</body>
+</html>

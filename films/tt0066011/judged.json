@@ -1,0 +1,42 @@
+{
+ "judges": [
+  "~google/gemini-pro-latest",
+  "thinkingmachines/inkling",
+  "meta/muse-spark-open"
+ ],
+ "windows": [
+  {
+   "start": 589.3,
+   "end": 590.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "error:JSONDecodeError"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 1285.3,
+   "end": 1287.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 3197.5,
+   "end": 3198.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  }
+ ]
+}

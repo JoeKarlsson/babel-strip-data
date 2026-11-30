@@ -1,0 +1,42 @@
+{
+ "judges": [
+  "~google/gemini-pro-latest",
+  "thinkingmachines/inkling",
+  "meta/muse-spark-open"
+ ],
+ "windows": [
+  {
+   "start": 1712.2,
+   "end": 1713.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "it",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 1729.4,
+   "end": 1730.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "hi",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 3892.4,
+   "end": 3894.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "fr",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "de"
+   },
+   "judged": null
+  }
+ ]
+}

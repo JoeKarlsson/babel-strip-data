@@ -1,0 +1,75 @@
+{
+ "judges": [
+  "~google/gemini-pro-latest",
+  "thinkingmachines/inkling",
+  "meta/muse-spark-open"
+ ],
+ "windows": [
+  {
+   "start": 1075.9,
+   "end": 1077.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "zh",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 3155.2,
+   "end": 3157.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 4492.3,
+   "end": 4496.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "de",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "de"
+   },
+   "judged": "de"
+  },
+  {
+   "start": 5405.5,
+   "end": 5406.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 5445.2,
+   "end": 5453.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "error:TimeoutError",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 5716.1,
+   "end": 5725.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "mixed",
+    "thinkingmachines/inkling": "de",
+    "meta/muse-spark-open": "other:unknown"
+   },
+   "judged": null
+  }
+ ]
+}

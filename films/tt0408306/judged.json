@@ -1,0 +1,592 @@
+{
+ "judges": [
+  "~google/gemini-pro-latest",
+  "thinkingmachines/inkling",
+  "meta/muse-spark-open"
+ ],
+ "windows": [
+  {
+   "start": 136.1,
+   "end": 138.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "error:TimeoutError",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 359.3,
+   "end": 364.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "mixed",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "ar"
+   },
+   "judged": null
+  },
+  {
+   "start": 513.7,
+   "end": 523.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "mixed",
+    "thinkingmachines/inkling": "mixed",
+    "meta/muse-spark-open": "mixed"
+   },
+   "judged": "mixed"
+  },
+  {
+   "start": 523.7,
+   "end": 533.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "mixed",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 598.3,
+   "end": 607.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 608.7,
+   "end": 610.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "ar",
+    "meta/muse-spark-open": "ar"
+   },
+   "judged": "ar"
+  },
+  {
+   "start": 613.1,
+   "end": 623.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "he",
+    "thinkingmachines/inkling": "he",
+    "meta/muse-spark-open": "he"
+   },
+   "judged": "he"
+  },
+  {
+   "start": 623.1,
+   "end": 632.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "he",
+    "thinkingmachines/inkling": "he",
+    "meta/muse-spark-open": "he"
+   },
+   "judged": "he"
+  },
+  {
+   "start": 634.3,
+   "end": 643.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "he",
+    "thinkingmachines/inkling": "ar",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": null
+  },
+  {
+   "start": 730.0,
+   "end": 740.0,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 740.0,
+   "end": 743.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 840.4,
+   "end": 842.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "pt",
+    "meta/muse-spark-open": "it"
+   },
+   "judged": null
+  },
+  {
+   "start": 1446.9,
+   "end": 1448.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "de",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "other:unknown"
+   },
+   "judged": null
+  },
+  {
+   "start": 1453.4,
+   "end": 1457.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "es"
+   },
+   "judged": "es"
+  },
+  {
+   "start": 2000.9,
+   "end": 2002.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "it",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "it"
+   },
+   "judged": "it"
+  },
+  {
+   "start": 2108.0,
+   "end": 2118.0,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "error:TimeoutError",
+    "meta/muse-spark-open": "it"
+   },
+   "judged": null
+  },
+  {
+   "start": 2328.3,
+   "end": 2333.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "ar",
+    "meta/muse-spark-open": "ar"
+   },
+   "judged": "ar"
+  },
+  {
+   "start": 2339.2,
+   "end": 2340.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "fa"
+   },
+   "judged": null
+  },
+  {
+   "start": 2484.1,
+   "end": 2485.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 3355.4,
+   "end": 3357.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "it",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "it"
+   },
+   "judged": "it"
+  },
+  {
+   "start": 3453.7,
+   "end": 3455.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "sw",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 3498.1,
+   "end": 3499.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "it",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 3640.5,
+   "end": 3642.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "yi",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 3655.2,
+   "end": 3656.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "he",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 3741.2,
+   "end": 3742.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 3770.3,
+   "end": 3772.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 4308.8,
+   "end": 4309.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 4370.8,
+   "end": 4372.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "he",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 4373.6,
+   "end": 4381.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "he",
+    "thinkingmachines/inkling": "uz",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": null
+  },
+  {
+   "start": 4392.4,
+   "end": 4398.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 4404.5,
+   "end": 4406.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "error:TimeoutError",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 4789.1,
+   "end": 4790.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 4960.9,
+   "end": 4962.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "pl",
+    "thinkingmachines/inkling": "it",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 5029.9,
+   "end": 5034.0,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 5054.0,
+   "end": 5064.0,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "mixed"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 5157.9,
+   "end": 5159.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "es",
+    "thinkingmachines/inkling": "uz",
+    "meta/muse-spark-open": "sd"
+   },
+   "judged": null
+  },
+  {
+   "start": 5234.5,
+   "end": 5235.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ru",
+    "thinkingmachines/inkling": "tr",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": null
+  },
+  {
+   "start": 5368.9,
+   "end": 5370.0,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "es",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "de"
+   },
+   "judged": null
+  },
+  {
+   "start": 5371.5,
+   "end": 5372.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "de",
+    "thinkingmachines/inkling": "nl",
+    "meta/muse-spark-open": "de"
+   },
+   "judged": "de"
+  },
+  {
+   "start": 5511.7,
+   "end": 5513.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 5747.9,
+   "end": 5750.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "en"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 5767.5,
+   "end": 5768.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ar",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "ar"
+   },
+   "judged": "ar"
+  },
+  {
+   "start": 5770.1,
+   "end": 5771.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "hi",
+    "thinkingmachines/inkling": "es",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 5811.5,
+   "end": 5821.5,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "mixed",
+    "thinkingmachines/inkling": "ru",
+    "meta/muse-spark-open": "mixed"
+   },
+   "judged": "mixed"
+  },
+  {
+   "start": 5873.7,
+   "end": 5876.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ru",
+    "thinkingmachines/inkling": "tl",
+    "meta/muse-spark-open": "ru"
+   },
+   "judged": "ru"
+  },
+  {
+   "start": 5883.4,
+   "end": 5885.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ru",
+    "thinkingmachines/inkling": "hi",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": null
+  },
+  {
+   "start": 5896.4,
+   "end": 5897.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "ru",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "ru"
+   },
+   "judged": "ru"
+  },
+  {
+   "start": 5973.4,
+   "end": 5977.2,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "el",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "el"
+   },
+   "judged": "el"
+  },
+  {
+   "start": 6091.6,
+   "end": 6094.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "el",
+    "thinkingmachines/inkling": "pt",
+    "meta/muse-spark-open": "el"
+   },
+   "judged": "el"
+  },
+  {
+   "start": 6330.8,
+   "end": 6334.1,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "it"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 6894.9,
+   "end": 6897.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "en"
+  },
+  {
+   "start": 8024.6,
+   "end": 8025.7,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "de",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "de"
+   },
+   "judged": "de"
+  },
+  {
+   "start": 8116.4,
+   "end": 8117.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "ar"
+   },
+   "judged": "en"
+  }
+ ]
+}

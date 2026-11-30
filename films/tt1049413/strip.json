@@ -1,0 +1,9117 @@
+{
+  "film": "dialogue.opus",
+  "duration": 5797.63,
+  "pipeline": {
+    "commit": "7aa5e77",
+    "whisper": "large-v3",
+    "qwen": "Qwen/Qwen2.5-Omni-7B",
+    "min_probability": 0.5,
+    "min_pause_ms": 1000,
+    "max_window": 10.0,
+    "min_window": 1.0,
+    "min_agreed_seconds": 10,
+    "restricted_min_probability": 0.4,
+    "qwen_weights": "int8"
+  },
+  "audio_track": {
+    "index": 0,
+    "channels": 1,
+    "disposition": {
+      "default": 0
+    },
+    "tags": {
+      "language": "eng"
+    }
+  },
+  "film_languages": [
+    "en"
+  ],
+  "totals": {
+    "en": 2165.0,
+    "uncertain": 15.7
+  },
+  "non_english": {
+    "low": 0.0,
+    "high": 0.007,
+    "labeled_non_english": 0.0,
+    "uncertain_whisper_non_english": 0.166
+  },
+  "minutes": [
+    {
+      "en": 6.7
+    },
+    {
+      "en": 58.0
+    },
+    {
+      "en": 47.8
+    },
+    {
+      "en": 26.0
+    },
+    {
+      "en": 27.7
+    },
+    {
+      "en": 25.3
+    },
+    {
+      "en": 47.9
+    },
+    {
+      "en": 6.4
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+      "en": 1.4
+    },
+    {
+      "en": 2.8
+    },
+    {
+      "en": 38.1
+    },
+    {
+      "en": 48.8,
+      "uncertain": 1.2
+    },
+    {
+      "en": 49.7
+    },
+    {
+      "en": 46.4,
+      "uncertain": 1.3
+    },
+    {
+      "en": 9.0
+    },
+    {},
+    {
+      "en": 20.4
+    },
+    {
+      "en": 7.9
+    },
+    {},
+    {},
+    {
+      "en": 8.6
+    },
+    {
+      "en": 38.6
+    },
+    {
+      "en": 30.1,
+      "uncertain": 2.1
+    },
+    {},
+    {
+      "en": 27.3
+    },
+    {
+      "en": 43.6
+    },
+    {
+      "en": 23.7
+    },
+    {
+      "en": 6.0
+    },
+    {
+      "en": 34.8
+    },
+    {
+      "en": 43.8
+    },
+    {
+      "en": 14.9
+    },
+    {
+      "en": 33.2
+    },
+    {
+      "en": 23.0
+    },
+    {
+      "en": 44.4
+    },
+    {
+      "en": 50.7
+    },
+    {
+      "en": 39.5
+    },
+    {
+      "en": 39.6
+    },
+    {
+      "en": 55.9
+    },
+    {
+      "en": 55.2
+    },
+    {
+      "en": 57.9
+    },
+    {
+      "en": 53.9
+    },
+    {
+      "en": 39.3
+    },
+    {
+      "en": 19.1
+    },
+    {
+      "en": 47.2
+    },
+    {
+      "en": 30.9
+    },
+    {
+      "en": 19.1
+    },
+    {
+      "en": 33.7
+    },
+    {
+      "en": 42.5
+    },
+    {
+      "en": 9.5,
+      "uncertain": 5.7
+    },
+    {
+      "en": 40.5
+    },
+    {
+      "en": 50.3
+    },
+    {
+      "en": 52.1,
+      "uncertain": 1.8
+    },
+    {
+      "en": 54.4
+    },
+    {
+      "en": 48.8
+    },
+    {
+      "en": 47.0
+    },
+    {
+      "en": 34.2
+    },
+    {
+      "en": 12.9
+    },
+    {},
+    {},
+    {
+      "en": 6.6
+    },
+    {
+      "uncertain": 1.3,
+      "en": 39.7
+    },
+    {
+      "en": 48.1
+    },
+    {
+      "en": 11.7
+    },
+    {
+      "en": 1.9
+    },
+    {
+      "en": 23.1
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "en": 12.3
+    },
+    {
+      "en": 35.6
+    },
+    {
+      "en": 18.7
+    },
+    {
+      "en": 27.7
+    },
+    {
+      "en": 21.8
+    },
+    {
+      "en": 3.7,
+      "uncertain": 1.3
+    },
+    {
+      "en": 2.3
+    },
+    {},
+    {},
+    {},
+    {
+      "en": 4.2
+    },
+    {
+      "en": 21.7
+    },
+    {
+      "en": 41.6
+    },
+    {
+      "en": 27.7,
+      "uncertain": 1.0
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "en": 23.9
+    },
+    {
+      "en": 16.2
+    },
+    {}
+  ],
+  "segments": [
+    {
+      "start": 53.3,
+      "end": 63.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.94
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.94
+        ],
+        [
+          "es",
+          0.014
+        ],
+        [
+          "pt",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 63.3,
+      "end": 73.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 73.3,
+      "end": 83.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.913
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.913
+        ],
+        [
+          "ru",
+          0.013
+        ],
+        [
+          "es",
+          0.013
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 83.3,
+      "end": 93.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.94
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.94
+        ],
+        [
+          "nn",
+          0.008
+        ],
+        [
+          "ru",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 93.3,
+      "end": 103.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.945
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.945
+        ],
+        [
+          "es",
+          0.007
+        ],
+        [
+          "nn",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 103.3,
+      "end": 107.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.957
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.957
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "ru",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 109.1,
+      "end": 119.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "la",
+          0.003
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 119.1,
+      "end": 129.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "pt",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 129.1,
+      "end": 132.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.924
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.924
+        ],
+        [
+          "es",
+          0.011
+        ],
+        [
+          "cy",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 133.9,
+      "end": 143.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.959
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.959
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 143.9,
+      "end": 153.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.949
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.949
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 153.9,
+      "end": 158.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "pt",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 165.2,
+      "end": 169.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 171.8,
+      "end": 178.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.933
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.933
+        ],
+        [
+          "es",
+          0.007
+        ],
+        [
+          "ru",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 179.4,
+      "end": 181.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.938
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.938
+        ],
+        [
+          "haw",
+          0.007
+        ],
+        [
+          "nn",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 184.0,
+      "end": 189.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.958
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.958
+        ],
+        [
+          "pt",
+          0.008
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 191.1,
+      "end": 194.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "pt",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 221.2,
+      "end": 231.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.981
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.981
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "ja",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 231.2,
+      "end": 236.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.963
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.963
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "nn",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 241.2,
+      "end": 251.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.983
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.983
+        ],
+        [
+          "es",
+          0.002
+        ],
+        [
+          "ja",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 251.2,
+      "end": 256.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "es",
+          0.002
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 257.8,
+      "end": 259.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "ja",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 262.7,
+      "end": 265.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.977
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.977
+        ],
+        [
+          "haw",
+          0.005
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 268.9,
+      "end": 271.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.989
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.989
+        ],
+        [
+          "nn",
+          0.001
+        ],
+        [
+          "es",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 275.7,
+      "end": 281.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.989
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.989
+        ],
+        [
+          "haw",
+          0.001
+        ],
+        [
+          "nn",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 326.2,
+      "end": 327.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 330.7,
+      "end": 337.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 338.7,
+      "end": 342.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "la",
+          0.004
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 343.2,
+      "end": 345.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.988
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.988
+        ],
+        [
+          "la",
+          0.001
+        ],
+        [
+          "nn",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 348.0,
+      "end": 358.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 358.0,
+      "end": 365.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.976
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.976
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "pt",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 367.1,
+      "end": 373.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "ja",
+          0.003
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 374.9,
+      "end": 384.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.995
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.995
+        ],
+        [
+          "es",
+          0.001
+        ],
+        [
+          "pt",
+          0.0
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 384.9,
+      "end": 394.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 394.9,
+      "end": 397.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.99
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.99
+        ],
+        [
+          "ja",
+          0.001
+        ],
+        [
+          "es",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 405.1,
+      "end": 415.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "pt",
+          0.004
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 416.7,
+      "end": 419.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.989
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.989
+        ],
+        [
+          "haw",
+          0.002
+        ],
+        [
+          "cy",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 420.9,
+      "end": 423.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.981
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.981
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "de",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 425.1,
+      "end": 429.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.99
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.99
+        ],
+        [
+          "ja",
+          0.002
+        ],
+        [
+          "es",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 722.7,
+      "end": 724.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.913
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.913
+        ],
+        [
+          "ja",
+          0.016
+        ],
+        [
+          "pt",
+          0.01
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 822.8,
+      "end": 824.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.94
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.94
+        ],
+        [
+          "ru",
+          0.011
+        ],
+        [
+          "nn",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 828.2,
+      "end": 829.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 858.0,
+      "end": 868.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.902
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.902
+        ],
+        [
+          "pt",
+          0.013
+        ],
+        [
+          "es",
+          0.012
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 868.0,
+      "end": 875.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.938
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.938
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "th",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 877.2,
+      "end": 887.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.943
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.943
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 887.2,
+      "end": 889.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "cy",
+          0.005
+        ],
+        [
+          "nn",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 891.4,
+      "end": 901.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.953
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.953
+        ],
+        [
+          "nn",
+          0.014
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 901.4,
+      "end": 908.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.922
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.922
+        ],
+        [
+          "pt",
+          0.012
+        ],
+        [
+          "nn",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 909.7,
+      "end": 911.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "zh",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 912.3,
+      "end": 922.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.885
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.885
+        ],
+        [
+          "es",
+          0.027
+        ],
+        [
+          "ru",
+          0.011
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 922.3,
+      "end": 923.5,
+      "label": "uncertain",
+      "whisper": [
+        "en",
+        0.296
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.296
+        ],
+        [
+          "ru",
+          0.161
+        ],
+        [
+          "nn",
+          0.08
+        ]
+      ],
+      "qwen": "es",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 924.8,
+      "end": 934.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "la",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 934.8,
+      "end": 944.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.955
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.955
+        ],
+        [
+          "ru",
+          0.006
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 944.8,
+      "end": 954.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 959.8,
+      "end": 969.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.967
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.967
+        ],
+        [
+          "ru",
+          0.004
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 969.8,
+      "end": 972.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.889
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.889
+        ],
+        [
+          "nn",
+          0.013
+        ],
+        [
+          "es",
+          0.012
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 979.8,
+      "end": 984.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.904
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.904
+        ],
+        [
+          "es",
+          0.014
+        ],
+        [
+          "pt",
+          0.013
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 985.8,
+      "end": 995.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "nn",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 995.8,
+      "end": 1005.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.935
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.935
+        ],
+        [
+          "pt",
+          0.009
+        ],
+        [
+          "nn",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1005.8,
+      "end": 1015.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.934
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.934
+        ],
+        [
+          "es",
+          0.01
+        ],
+        [
+          "pt",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1015.8,
+      "end": 1017.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.974
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.974
+        ],
+        [
+          "pt",
+          0.003
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1018.8,
+      "end": 1028.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.934
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.934
+        ],
+        [
+          "ru",
+          0.009
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1028.8,
+      "end": 1038.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "pt",
+          0.005
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1038.8,
+      "end": 1046.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.943
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.943
+        ],
+        [
+          "es",
+          0.008
+        ],
+        [
+          "pt",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1049.5,
+      "end": 1052.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.946
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.946
+        ],
+        [
+          "nn",
+          0.012
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1054.3,
+      "end": 1055.6,
+      "label": "uncertain",
+      "whisper": [
+        "en",
+        0.356
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.356
+        ],
+        [
+          "ru",
+          0.098
+        ],
+        [
+          "ko",
+          0.065
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 1057.2,
+      "end": 1060.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.731
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.731
+        ],
+        [
+          "ru",
+          0.046
+        ],
+        [
+          "ko",
+          0.023
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1061.7,
+      "end": 1062.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.889
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.889
+        ],
+        [
+          "pt",
+          0.014
+        ],
+        [
+          "es",
+          0.011
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1064.0,
+      "end": 1074.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "nn",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1075.8,
+      "end": 1078.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.712
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.712
+        ],
+        [
+          "nn",
+          0.06
+        ],
+        [
+          "ja",
+          0.028
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1123.0,
+      "end": 1132.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.994
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.994
+        ],
+        [
+          "ru",
+          0.001
+        ],
+        [
+          "nn",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1239.1,
+      "end": 1249.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.924
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.924
+        ],
+        [
+          "nn",
+          0.013
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1249.1,
+      "end": 1259.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.949
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.949
+        ],
+        [
+          "nn",
+          0.011
+        ],
+        [
+          "haw",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1261.5,
+      "end": 1269.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.987
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.987
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "haw",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1464.1,
+      "end": 1465.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.772
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.772
+        ],
+        [
+          "es",
+          0.028
+        ],
+        [
+          "pt",
+          0.024
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1479.5,
+      "end": 1481.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1486.4,
+      "end": 1490.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.98
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.98
+        ],
+        [
+          "pt",
+          0.004
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1491.6,
+      "end": 1492.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.57
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.57
+        ],
+        [
+          "es",
+          0.063
+        ],
+        [
+          "ru",
+          0.053
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1503.9,
+      "end": 1508.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.945
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.945
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1519.1,
+      "end": 1529.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "pt",
+          0.002
+        ],
+        [
+          "ja",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1529.1,
+      "end": 1539.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1539.1,
+      "end": 1549.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.977
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.977
+        ],
+        [
+          "ja",
+          0.003
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1553.7,
+      "end": 1557.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.974
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.974
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "haw",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1562.8,
+      "end": 1572.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.953
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.953
+        ],
+        [
+          "ru",
+          0.006
+        ],
+        [
+          "pt",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1572.8,
+      "end": 1574.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.898
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.898
+        ],
+        [
+          "pt",
+          0.013
+        ],
+        [
+          "ru",
+          0.011
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1575.8,
+      "end": 1585.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "cy",
+          0.004
+        ],
+        [
+          "la",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1585.8,
+      "end": 1591.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1598.7,
+      "end": 1601.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.96
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.96
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1614.0,
+      "end": 1616.1,
+      "label": "uncertain",
+      "whisper": [
+        "en",
+        0.387
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.387
+        ],
+        [
+          "la",
+          0.144
+        ],
+        [
+          "pt",
+          0.138
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 1697.2,
+      "end": 1699.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1701.3,
+      "end": 1711.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.958
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.958
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1711.3,
+      "end": 1713.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "cy",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1727.1,
+      "end": 1737.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.986
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.986
+        ],
+        [
+          "es",
+          0.002
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1737.1,
+      "end": 1744.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1749.4,
+      "end": 1759.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.959
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.959
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1759.4,
+      "end": 1761.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "cy",
+          0.003
+        ],
+        [
+          "ko",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1764.4,
+      "end": 1771.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1772.1,
+      "end": 1776.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.989
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.989
+        ],
+        [
+          "haw",
+          0.002
+        ],
+        [
+          "la",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1783.3,
+      "end": 1790.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "pt",
+          0.003
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1792.2,
+      "end": 1801.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "la",
+          0.003
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1813.3,
+      "end": 1822.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.578
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.578
+        ],
+        [
+          "pt",
+          0.095
+        ],
+        [
+          "vi",
+          0.049
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 1834.7,
+      "end": 1839.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.739
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.739
+        ],
+        [
+          "nn",
+          0.07
+        ],
+        [
+          "zh",
+          0.029
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 1851.2,
+      "end": 1858.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.989
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.989
+        ],
+        [
+          "la",
+          0.001
+        ],
+        [
+          "ru",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1859.7,
+      "end": 1864.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "cy",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1918.0,
+      "end": 1919.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.945
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.945
+        ],
+        [
+          "cy",
+          0.008
+        ],
+        [
+          "pt",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1921.9,
+      "end": 1931.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.929
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.929
+        ],
+        [
+          "es",
+          0.01
+        ],
+        [
+          "pt",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1931.9,
+      "end": 1934.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.643
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.643
+        ],
+        [
+          "nn",
+          0.107
+        ],
+        [
+          "ru",
+          0.059
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1937.9,
+      "end": 1941.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "nn",
+          0.01
+        ],
+        [
+          "haw",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1947.0,
+      "end": 1951.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "pt",
+          0.004
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1957.5,
+      "end": 1959.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.967
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.967
+        ],
+        [
+          "ru",
+          0.004
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1966.1,
+      "end": 1973.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.958
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.958
+        ],
+        [
+          "es",
+          0.006
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1974.7,
+      "end": 1984.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1984.7,
+      "end": 1994.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.946
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.946
+        ],
+        [
+          "pt",
+          0.009
+        ],
+        [
+          "ru",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 1994.7,
+      "end": 1997.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.983
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.983
+        ],
+        [
+          "ja",
+          0.002
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2001.5,
+      "end": 2011.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.921
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.921
+        ],
+        [
+          "es",
+          0.01
+        ],
+        [
+          "ru",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2011.5,
+      "end": 2019.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.964
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.964
+        ],
+        [
+          "es",
+          0.006
+        ],
+        [
+          "ru",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2020.5,
+      "end": 2024.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2035.1,
+      "end": 2045.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.946
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.946
+        ],
+        [
+          "haw",
+          0.008
+        ],
+        [
+          "nn",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2045.1,
+      "end": 2054.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.959
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.959
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2117.8,
+      "end": 2118.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2121.1,
+      "end": 2123.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.992
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.992
+        ],
+        [
+          "es",
+          0.001
+        ],
+        [
+          "nn",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2127.6,
+      "end": 2128.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.958
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.958
+        ],
+        [
+          "cy",
+          0.005
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2131.1,
+      "end": 2141.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.939
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.939
+        ],
+        [
+          "ru",
+          0.008
+        ],
+        [
+          "es",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2141.1,
+      "end": 2151.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2151.1,
+      "end": 2161.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.938
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.938
+        ],
+        [
+          "es",
+          0.011
+        ],
+        [
+          "pt",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2164.1,
+      "end": 2166.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.899
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.899
+        ],
+        [
+          "cy",
+          0.054
+        ],
+        [
+          "nn",
+          0.01
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2170.3,
+      "end": 2177.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "cy",
+          0.004
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2178.8,
+      "end": 2186.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.825
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.825
+        ],
+        [
+          "nn",
+          0.023
+        ],
+        [
+          "ru",
+          0.015
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2194.5,
+      "end": 2198.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.925
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.925
+        ],
+        [
+          "nn",
+          0.018
+        ],
+        [
+          "haw",
+          0.014
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2199.7,
+      "end": 2200.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.584
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.584
+        ],
+        [
+          "ru",
+          0.078
+        ],
+        [
+          "pt",
+          0.069
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2220.0,
+      "end": 2229.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.938
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.938
+        ],
+        [
+          "nn",
+          0.015
+        ],
+        [
+          "la",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2233.1,
+      "end": 2237.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.938
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.938
+        ],
+        [
+          "ja",
+          0.012
+        ],
+        [
+          "nn",
+          0.011
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2239.2,
+      "end": 2248.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "la",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2250.0,
+      "end": 2251.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.825
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.825
+        ],
+        [
+          "de",
+          0.027
+        ],
+        [
+          "tl",
+          0.017
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2258.3,
+      "end": 2269.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.992
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.992
+        ],
+        [
+          "es",
+          0.001
+        ],
+        [
+          "pt",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2271.3,
+      "end": 2281.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.876
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.876
+        ],
+        [
+          "pt",
+          0.02
+        ],
+        [
+          "ru",
+          0.013
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2281.3,
+      "end": 2288.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.809
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.809
+        ],
+        [
+          "ar",
+          0.024
+        ],
+        [
+          "pt",
+          0.022
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2290.7,
+      "end": 2300.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2300.7,
+      "end": 2305.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.816
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.816
+        ],
+        [
+          "es",
+          0.043
+        ],
+        [
+          "pt",
+          0.042
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2307.3,
+      "end": 2309.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.673
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.673
+        ],
+        [
+          "ru",
+          0.092
+        ],
+        [
+          "es",
+          0.033
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2310.7,
+      "end": 2311.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.422
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.422
+        ],
+        [
+          "ru",
+          0.125
+        ],
+        [
+          "pt",
+          0.07
+        ]
+      ],
+      "qwen": "es",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 2315.4,
+      "end": 2325.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "pt",
+          0.008
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2325.4,
+      "end": 2335.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.948
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.948
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2335.4,
+      "end": 2339.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.879
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.879
+        ],
+        [
+          "es",
+          0.023
+        ],
+        [
+          "ru",
+          0.017
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2340.3,
+      "end": 2348.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.943
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.943
+        ],
+        [
+          "cy",
+          0.007
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2349.5,
+      "end": 2359.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "pt",
+          0.004
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2360.5,
+      "end": 2363.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.941
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.941
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "pt",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2365.4,
+      "end": 2367.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.907
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.907
+        ],
+        [
+          "nn",
+          0.015
+        ],
+        [
+          "ja",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2371.9,
+      "end": 2379.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.983
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.983
+        ],
+        [
+          "pt",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2380.6,
+      "end": 2389.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.977
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.977
+        ],
+        [
+          "es",
+          0.002
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2401.0,
+      "end": 2402.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "cy",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2404.6,
+      "end": 2410.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.929
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.929
+        ],
+        [
+          "pt",
+          0.008
+        ],
+        [
+          "nn",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2414.0,
+      "end": 2415.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.909
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.909
+        ],
+        [
+          "pt",
+          0.015
+        ],
+        [
+          "nn",
+          0.015
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2420.6,
+      "end": 2430.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.901
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.901
+        ],
+        [
+          "vi",
+          0.02
+        ],
+        [
+          "pt",
+          0.011
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2430.6,
+      "end": 2432.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.933
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.933
+        ],
+        [
+          "cy",
+          0.039
+        ],
+        [
+          "nl",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2434.1,
+      "end": 2435.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.919
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.919
+        ],
+        [
+          "es",
+          0.009
+        ],
+        [
+          "ru",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2443.3,
+      "end": 2453.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.981
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.981
+        ],
+        [
+          "pt",
+          0.002
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2453.3,
+      "end": 2460.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.921
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.921
+        ],
+        [
+          "nn",
+          0.013
+        ],
+        [
+          "pt",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2462.2,
+      "end": 2472.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "pt",
+          0.005
+        ],
+        [
+          "ru",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2472.2,
+      "end": 2482.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.953
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.953
+        ],
+        [
+          "pt",
+          0.008
+        ],
+        [
+          "ru",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2482.2,
+      "end": 2491.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2494.0,
+      "end": 2504.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.935
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.935
+        ],
+        [
+          "es",
+          0.037
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2504.0,
+      "end": 2514.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.888
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.888
+        ],
+        [
+          "ru",
+          0.017
+        ],
+        [
+          "ja",
+          0.017
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2514.0,
+      "end": 2524.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.894
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.894
+        ],
+        [
+          "ru",
+          0.02
+        ],
+        [
+          "nn",
+          0.016
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2524.0,
+      "end": 2534.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.963
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.963
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "ru",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2534.0,
+      "end": 2539.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.952
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.952
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2541.1,
+      "end": 2551.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2551.1,
+      "end": 2554.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.946
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.946
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "ko",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2555.8,
+      "end": 2565.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "nn",
+          0.011
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2565.8,
+      "end": 2574.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2577.0,
+      "end": 2587.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2587.0,
+      "end": 2597.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.979
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.979
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2597.0,
+      "end": 2603.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.851
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.851
+        ],
+        [
+          "km",
+          0.045
+        ],
+        [
+          "nn",
+          0.012
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2605.2,
+      "end": 2615.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.976
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.976
+        ],
+        [
+          "ru",
+          0.003
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2615.2,
+      "end": 2625.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.98
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.98
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2625.2,
+      "end": 2635.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.928
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.928
+        ],
+        [
+          "ru",
+          0.01
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2635.2,
+      "end": 2645.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.953
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.953
+        ],
+        [
+          "nn",
+          0.014
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2645.2,
+      "end": 2655.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.959
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.959
+        ],
+        [
+          "pt",
+          0.005
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2655.2,
+      "end": 2665.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "pt",
+          0.007
+        ],
+        [
+          "ru",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2665.2,
+      "end": 2672.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "pt",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2675.1,
+      "end": 2678.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.981
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.981
+        ],
+        [
+          "pt",
+          0.003
+        ],
+        [
+          "km",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2682.4,
+      "end": 2692.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.984
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.984
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2692.4,
+      "end": 2700.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.957
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.957
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2707.4,
+      "end": 2717.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.907
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.907
+        ],
+        [
+          "es",
+          0.014
+        ],
+        [
+          "ru",
+          0.013
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2717.4,
+      "end": 2727.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.913
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.913
+        ],
+        [
+          "nn",
+          0.01
+        ],
+        [
+          "ru",
+          0.01
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2727.4,
+      "end": 2737.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "ru",
+          0.007
+        ],
+        [
+          "nn",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2737.4,
+      "end": 2744.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.923
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.923
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "es",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2747.6,
+      "end": 2749.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.891
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.891
+        ],
+        [
+          "ko",
+          0.014
+        ],
+        [
+          "pt",
+          0.013
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2763.9,
+      "end": 2766.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.955
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.955
+        ],
+        [
+          "de",
+          0.003
+        ],
+        [
+          "ja",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2770.0,
+      "end": 2771.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.979
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.979
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "cy",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2797.7,
+      "end": 2802.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2803.6,
+      "end": 2812.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "haw",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2816.1,
+      "end": 2818.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.986
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.986
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "ja",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2824.8,
+      "end": 2834.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.984
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.984
+        ],
+        [
+          "pt",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2836.4,
+      "end": 2845.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.965
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.965
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "la",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2846.1,
+      "end": 2856.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.992
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.992
+        ],
+        [
+          "ru",
+          0.001
+        ],
+        [
+          "es",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2856.1,
+      "end": 2866.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.935
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.935
+        ],
+        [
+          "es",
+          0.01
+        ],
+        [
+          "ru",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2866.1,
+      "end": 2874.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.985
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.985
+        ],
+        [
+          "es",
+          0.002
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2885.4,
+      "end": 2892.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.988
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.988
+        ],
+        [
+          "la",
+          0.003
+        ],
+        [
+          "ja",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2893.6,
+      "end": 2896.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "haw",
+          0.005
+        ],
+        [
+          "cy",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2903.2,
+      "end": 2909.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.971
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.971
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2911.7,
+      "end": 2916.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.981
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.981
+        ],
+        [
+          "haw",
+          0.004
+        ],
+        [
+          "la",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2917.1,
+      "end": 2918.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.963
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.963
+        ],
+        [
+          "cy",
+          0.004
+        ],
+        [
+          "ja",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2919.9,
+      "end": 2923.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.955
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.955
+        ],
+        [
+          "cy",
+          0.005
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2924.9,
+      "end": 2926.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "de",
+          0.006
+        ],
+        [
+          "pt",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2927.6,
+      "end": 2931.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.974
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.974
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2948.1,
+      "end": 2950.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.94
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.94
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "la",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2982.1,
+      "end": 2992.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.988
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.988
+        ],
+        [
+          "ru",
+          0.001
+        ],
+        [
+          "nn",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 2992.1,
+      "end": 2998.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3002.0,
+      "end": 3007.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.927
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.927
+        ],
+        [
+          "pt",
+          0.01
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3012.7,
+      "end": 3015.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3017.3,
+      "end": 3018.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "pt",
+          0.005
+        ],
+        [
+          "cy",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3020.0,
+      "end": 3023.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "cy",
+          0.002
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3024.2,
+      "end": 3026.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.984
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.984
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "ru",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3027.9,
+      "end": 3034.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.979
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.979
+        ],
+        [
+          "nn",
+          0.003
+        ],
+        [
+          "es",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3037.2,
+      "end": 3045.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.964
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.964
+        ],
+        [
+          "pt",
+          0.007
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3056.5,
+      "end": 3067.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "la",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3070.8,
+      "end": 3072.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.624
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.624
+        ],
+        [
+          "ja",
+          0.051
+        ],
+        [
+          "pt",
+          0.047
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3086.4,
+      "end": 3096.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "ja",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3096.4,
+      "end": 3106.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.965
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.965
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3106.4,
+      "end": 3116.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.912
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.912
+        ],
+        [
+          "pt",
+          0.014
+        ],
+        [
+          "es",
+          0.012
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3116.4,
+      "end": 3126.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "ru",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3128.0,
+      "end": 3131.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.79
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.79
+        ],
+        [
+          "ru",
+          0.03
+        ],
+        [
+          "nn",
+          0.023
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 3132.5,
+      "end": 3138.2,
+      "label": "uncertain",
+      "whisper": [
+        "en",
+        0.238
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.238
+        ],
+        [
+          "ru",
+          0.213
+        ],
+        [
+          "nn",
+          0.113
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 3195.5,
+      "end": 3196.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "cy",
+          0.006
+        ],
+        [
+          "la",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3197.7,
+      "end": 3204.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.956
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.956
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3205.3,
+      "end": 3215.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "cy",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3215.3,
+      "end": 3224.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.944
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.944
+        ],
+        [
+          "ru",
+          0.007
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3226.5,
+      "end": 3236.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.99
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.99
+        ],
+        [
+          "ru",
+          0.001
+        ],
+        [
+          "pt",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3236.5,
+      "end": 3246.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "es",
+          0.006
+        ],
+        [
+          "ru",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3246.5,
+      "end": 3256.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.971
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.971
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3256.5,
+      "end": 3266.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.942
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.942
+        ],
+        [
+          "es",
+          0.008
+        ],
+        [
+          "ru",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3266.5,
+      "end": 3269.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.879
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.879
+        ],
+        [
+          "cy",
+          0.072
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3271.0,
+      "end": 3274.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "ru",
+          0.004
+        ],
+        [
+          "ja",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3276.9,
+      "end": 3286.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.967
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.967
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "nn",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3286.9,
+      "end": 3290.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.929
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.929
+        ],
+        [
+          "pt",
+          0.009
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3296.0,
+      "end": 3305.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.944
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.944
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "nn",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3306.1,
+      "end": 3316.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3316.1,
+      "end": 3317.9,
+      "label": "uncertain",
+      "whisper": [
+        "en",
+        0.338
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.338
+        ],
+        [
+          "ru",
+          0.12
+        ],
+        [
+          "ja",
+          0.11
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 3321.5,
+      "end": 3323.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "nn",
+          0.012
+        ],
+        [
+          "la",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3325.2,
+      "end": 3335.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.94
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.94
+        ],
+        [
+          "es",
+          0.01
+        ],
+        [
+          "cy",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3335.2,
+      "end": 3345.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.952
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.952
+        ],
+        [
+          "es",
+          0.006
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3345.2,
+      "end": 3355.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.942
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.942
+        ],
+        [
+          "ru",
+          0.009
+        ],
+        [
+          "es",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3355.2,
+      "end": 3365.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.969
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.969
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3365.2,
+      "end": 3375.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.961
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.961
+        ],
+        [
+          "nn",
+          0.006
+        ],
+        [
+          "ru",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3375.2,
+      "end": 3376.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.641
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.641
+        ],
+        [
+          "es",
+          0.099
+        ],
+        [
+          "pt",
+          0.072
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3377.7,
+      "end": 3387.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.957
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.957
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3387.7,
+      "end": 3393.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.939
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.939
+        ],
+        [
+          "pt",
+          0.012
+        ],
+        [
+          "ru",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3395.0,
+      "end": 3405.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.944
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.944
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3405.0,
+      "end": 3413.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.966
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.966
+        ],
+        [
+          "es",
+          0.006
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3416.7,
+      "end": 3426.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.958
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.958
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3426.7,
+      "end": 3436.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.929
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.929
+        ],
+        [
+          "ru",
+          0.012
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3436.7,
+      "end": 3446.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.956
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.956
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3446.7,
+      "end": 3456.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.967
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.967
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "zh",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3456.7,
+      "end": 3457.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.86
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.86
+        ],
+        [
+          "es",
+          0.056
+        ],
+        [
+          "fr",
+          0.032
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3460.7,
+      "end": 3463.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.976
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.976
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "cy",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3465.7,
+      "end": 3469.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.901
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.901
+        ],
+        [
+          "pt",
+          0.014
+        ],
+        [
+          "es",
+          0.01
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3470.6,
+      "end": 3472.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.846
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.846
+        ],
+        [
+          "cy",
+          0.097
+        ],
+        [
+          "nl",
+          0.023
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3475.2,
+      "end": 3477.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "nn",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3479.8,
+      "end": 3489.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.987
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.987
+        ],
+        [
+          "cy",
+          0.004
+        ],
+        [
+          "la",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3489.8,
+      "end": 3494.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.939
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.939
+        ],
+        [
+          "cy",
+          0.025
+        ],
+        [
+          "nn",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3495.5,
+      "end": 3497.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.921
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.921
+        ],
+        [
+          "cy",
+          0.039
+        ],
+        [
+          "nn",
+          0.016
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3499.6,
+      "end": 3503.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.973
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.973
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "cy",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3504.9,
+      "end": 3506.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.971
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.971
+        ],
+        [
+          "cy",
+          0.016
+        ],
+        [
+          "la",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3508.1,
+      "end": 3514.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "cy",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3516.7,
+      "end": 3526.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.948
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.948
+        ],
+        [
+          "pt",
+          0.007
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3526.7,
+      "end": 3534.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.952
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.952
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3541.8,
+      "end": 3549.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3551.8,
+      "end": 3554.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.91
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.91
+        ],
+        [
+          "haw",
+          0.019
+        ],
+        [
+          "pt",
+          0.01
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3556.0,
+      "end": 3558.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.885
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.885
+        ],
+        [
+          "pt",
+          0.018
+        ],
+        [
+          "cy",
+          0.017
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3561.4,
+      "end": 3563.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "pt",
+          0.007
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3564.7,
+      "end": 3567.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.928
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.928
+        ],
+        [
+          "pt",
+          0.011
+        ],
+        [
+          "es",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3573.6,
+      "end": 3577.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.987
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.987
+        ],
+        [
+          "pt",
+          0.002
+        ],
+        [
+          "la",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3587.3,
+      "end": 3597.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.923
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.923
+        ],
+        [
+          "es",
+          0.013
+        ],
+        [
+          "pt",
+          0.012
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3597.3,
+      "end": 3607.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "pt",
+          0.007
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3608.3,
+      "end": 3614.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.953
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.953
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "pt",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3822.0,
+      "end": 3826.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "pt",
+          0.003
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3837.2,
+      "end": 3839.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.976
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.976
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "fr",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3842.6,
+      "end": 3843.9,
+      "label": "uncertain",
+      "whisper": [
+        "ur",
+        0.174
+      ],
+      "whisper_top3": [
+        [
+          "ur",
+          0.174
+        ],
+        [
+          "ko",
+          0.134
+        ],
+        [
+          "en",
+          0.104
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 3846.5,
+      "end": 3856.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.946
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.946
+        ],
+        [
+          "nn",
+          0.009
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3856.5,
+      "end": 3859.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.766
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.766
+        ],
+        [
+          "ru",
+          0.083
+        ],
+        [
+          "es",
+          0.016
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3864.7,
+      "end": 3874.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.926
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.926
+        ],
+        [
+          "ru",
+          0.011
+        ],
+        [
+          "vi",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3874.7,
+      "end": 3885.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.973
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.973
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3888.2,
+      "end": 3891.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.948
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.948
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "haw",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3896.7,
+      "end": 3906.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "de",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3906.7,
+      "end": 3916.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.977
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.977
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "pt",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3916.7,
+      "end": 3926.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.989
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.989
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "ja",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3926.7,
+      "end": 3936.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.993
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.993
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "es",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3936.7,
+      "end": 3940.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.967
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.967
+        ],
+        [
+          "haw",
+          0.011
+        ],
+        [
+          "nn",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3943.2,
+      "end": 3944.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "ja",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3948.3,
+      "end": 3954.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.973
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.973
+        ],
+        [
+          "nn",
+          0.008
+        ],
+        [
+          "la",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3961.7,
+      "end": 3963.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.96
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.96
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3964.7,
+      "end": 3968.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.967
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.967
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 3978.7,
+      "end": 3984.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.963
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.963
+        ],
+        [
+          "pt",
+          0.005
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4052.0,
+      "end": 4053.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.972
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.972
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4082.5,
+      "end": 4085.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.973
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.973
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "la",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4087.0,
+      "end": 4089.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.882
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.882
+        ],
+        [
+          "pt",
+          0.018
+        ],
+        [
+          "es",
+          0.014
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4090.6,
+      "end": 4092.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.9
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.9
+        ],
+        [
+          "pt",
+          0.026
+        ],
+        [
+          "es",
+          0.013
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4097.5,
+      "end": 4107.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.922
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.922
+        ],
+        [
+          "nn",
+          0.013
+        ],
+        [
+          "cy",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4115.3,
+      "end": 4121.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.954
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.954
+        ],
+        [
+          "pt",
+          0.007
+        ],
+        [
+          "ru",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4513.4,
+      "end": 4524.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.974
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.974
+        ],
+        [
+          "ru",
+          0.005
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4553.7,
+      "end": 4555.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "cy",
+          0.005
+        ],
+        [
+          "la",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4566.6,
+      "end": 4576.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.937
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.937
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4576.6,
+      "end": 4579.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "la",
+          0.002
+        ],
+        [
+          "de",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4581.5,
+      "end": 4589.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.95
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.95
+        ],
+        [
+          "pt",
+          0.009
+        ],
+        [
+          "es",
+          0.005
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4593.1,
+      "end": 4600.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "ko",
+          0.005
+        ],
+        [
+          "ru",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4606.0,
+      "end": 4611.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.963
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.963
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "nn",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4614.9,
+      "end": 4616.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.939
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.939
+        ],
+        [
+          "nn",
+          0.012
+        ],
+        [
+          "haw",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4621.6,
+      "end": 4624.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.811
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.811
+        ],
+        [
+          "pt",
+          0.041
+        ],
+        [
+          "es",
+          0.03
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4660.4,
+      "end": 4670.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.946
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.946
+        ],
+        [
+          "pt",
+          0.012
+        ],
+        [
+          "es",
+          0.006
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4670.4,
+      "end": 4672.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.467
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.467
+        ],
+        [
+          "nn",
+          0.107
+        ],
+        [
+          "ko",
+          0.081
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 4676.6,
+      "end": 4681.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.935
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.935
+        ],
+        [
+          "ru",
+          0.009
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4694.0,
+      "end": 4704.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.899
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.899
+        ],
+        [
+          "pt",
+          0.024
+        ],
+        [
+          "vi",
+          0.021
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4704.0,
+      "end": 4709.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.985
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.985
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "de",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4719.1,
+      "end": 4723.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.962
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.962
+        ],
+        [
+          "cy",
+          0.004
+        ],
+        [
+          "mi",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4725.7,
+      "end": 4729.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.931
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.931
+        ],
+        [
+          "nn",
+          0.016
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4737.6,
+      "end": 4747.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "ru",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4747.6,
+      "end": 4750.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.727
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.727
+        ],
+        [
+          "ru",
+          0.065
+        ],
+        [
+          "ko",
+          0.025
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4751.4,
+      "end": 4754.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.944
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.944
+        ],
+        [
+          "pt",
+          0.008
+        ],
+        [
+          "ko",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4768.5,
+      "end": 4770.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.914
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.914
+        ],
+        [
+          "es",
+          0.019
+        ],
+        [
+          "nn",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4787.1,
+      "end": 4789.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.957
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.957
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "pt",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4791.9,
+      "end": 4793.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.435
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.435
+        ],
+        [
+          "ko",
+          0.125
+        ],
+        [
+          "ja",
+          0.054
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 4796.0,
+      "end": 4801.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.97
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.97
+        ],
+        [
+          "fr",
+          0.004
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4804.1,
+      "end": 4805.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.964
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.964
+        ],
+        [
+          "de",
+          0.013
+        ],
+        [
+          "nn",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 4807.6,
+      "end": 4808.9,
+      "label": "uncertain",
+      "whisper": [
+        "ko",
+        0.297
+      ],
+      "whisper_top3": [
+        [
+          "ko",
+          0.297
+        ],
+        [
+          "en",
+          0.223
+        ],
+        [
+          "zh",
+          0.141
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 4859.0,
+      "end": 4862.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.934
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.934
+        ],
+        [
+          "de",
+          0.013
+        ],
+        [
+          "es",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5150.8,
+      "end": 5152.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.984
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.984
+        ],
+        [
+          "nn",
+          0.002
+        ],
+        [
+          "cy",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5155.0,
+      "end": 5157.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.96
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.96
+        ],
+        [
+          "es",
+          0.005
+        ],
+        [
+          "la",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5164.2,
+      "end": 5169.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.923
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.923
+        ],
+        [
+          "ko",
+          0.015
+        ],
+        [
+          "ja",
+          0.008
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5170.6,
+      "end": 5174.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "la",
+          0.003
+        ],
+        [
+          "km",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5177.1,
+      "end": 5184.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.982
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.982
+        ],
+        [
+          "nn",
+          0.004
+        ],
+        [
+          "pt",
+          0.001
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5188.7,
+      "end": 5194.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.981
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.981
+        ],
+        [
+          "es",
+          0.003
+        ],
+        [
+          "pt",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5219.9,
+      "end": 5229.9,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.964
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.964
+        ],
+        [
+          "la",
+          0.01
+        ],
+        [
+          "es",
+          0.004
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5229.9,
+      "end": 5235.4,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.968
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.968
+        ],
+        [
+          "la",
+          0.008
+        ],
+        [
+          "nn",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5237.1,
+      "end": 5240.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.975
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.975
+        ],
+        [
+          "ru",
+          0.004
+        ],
+        [
+          "es",
+          0.003
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5241.6,
+      "end": 5245.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.939
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.939
+        ],
+        [
+          "es",
+          0.01
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5248.4,
+      "end": 5252.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.983
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.983
+        ],
+        [
+          "nn",
+          0.005
+        ],
+        [
+          "la",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5255.6,
+      "end": 5265.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.978
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.978
+        ],
+        [
+          "es",
+          0.004
+        ],
+        [
+          "la",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5265.6,
+      "end": 5268.7,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.927
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.927
+        ],
+        [
+          "nn",
+          0.012
+        ],
+        [
+          "ru",
+          0.01
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5271.0,
+      "end": 5272.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.976
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.976
+        ],
+        [
+          "pt",
+          0.006
+        ],
+        [
+          "fr",
+          0.002
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5275.2,
+      "end": 5276.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.652
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.652
+        ],
+        [
+          "ko",
+          0.054
+        ],
+        [
+          "es",
+          0.04
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 5284.1,
+      "end": 5294.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.893
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.893
+        ],
+        [
+          "la",
+          0.012
+        ],
+        [
+          "ko",
+          0.012
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5294.1,
+      "end": 5295.1,
+      "label": "uncertain",
+      "whisper": [
+        "en",
+        0.247
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.247
+        ],
+        [
+          "ru",
+          0.189
+        ],
+        [
+          "es",
+          0.1
+        ]
+      ],
+      "qwen": "zh",
+      "agreed": "uncertain"
+    },
+    {
+      "start": 5300.4,
+      "end": 5304.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.919
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.919
+        ],
+        [
+          "ru",
+          0.01
+        ],
+        [
+          "es",
+          0.009
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5305.3,
+      "end": 5315.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.948
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.948
+        ],
+        [
+          "nn",
+          0.007
+        ],
+        [
+          "ru",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5315.3,
+      "end": 5319.2,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.93
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.93
+        ],
+        [
+          "es",
+          0.016
+        ],
+        [
+          "pt",
+          0.014
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5655.3,
+      "end": 5661.8,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.772
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.772
+        ],
+        [
+          "ru",
+          0.046
+        ],
+        [
+          "es",
+          0.032
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5664.3,
+      "end": 5672.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.938
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.938
+        ],
+        [
+          "es",
+          0.007
+        ],
+        [
+          "nn",
+          0.007
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5674.2,
+      "end": 5676.3,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.662
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.662
+        ],
+        [
+          "nn",
+          0.139
+        ],
+        [
+          "ru",
+          0.045
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5682.1,
+      "end": 5689.1,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.835
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.835
+        ],
+        [
+          "ru",
+          0.027
+        ],
+        [
+          "nn",
+          0.02
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5710.9,
+      "end": 5714.6,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.861
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.861
+        ],
+        [
+          "ru",
+          0.022
+        ],
+        [
+          "cy",
+          0.018
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5716.7,
+      "end": 5727.5,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.763
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.763
+        ],
+        [
+          "ru",
+          0.036
+        ],
+        [
+          "es",
+          0.026
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    },
+    {
+      "start": 5729.3,
+      "end": 5731.0,
+      "label": "en",
+      "whisper": [
+        "en",
+        0.74
+      ],
+      "whisper_top3": [
+        [
+          "en",
+          0.74
+        ],
+        [
+          "nn",
+          0.055
+        ],
+        [
+          "ru",
+          0.03
+        ]
+      ],
+      "qwen": "en",
+      "agreed": "en"
+    }
+  ]
+}

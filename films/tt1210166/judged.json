@@ -1,0 +1,75 @@
+{
+ "judges": [
+  "~google/gemini-pro-latest",
+  "thinkingmachines/inkling",
+  "meta/muse-spark-open"
+ ],
+ "windows": [
+  {
+   "start": 1871.9,
+   "end": 1874.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "it",
+    "thinkingmachines/inkling": "it",
+    "meta/muse-spark-open": null
+   },
+   "judged": "it"
+  },
+  {
+   "start": 2565.4,
+   "end": 2566.8,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "none",
+    "meta/muse-spark-open": null
+   },
+   "judged": "none"
+  },
+  {
+   "start": 2792.1,
+   "end": 2793.4,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "en",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": null
+   },
+   "judged": "en"
+  },
+  {
+   "start": 2947.4,
+   "end": 2948.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 4019.5,
+   "end": 4020.6,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "en",
+    "meta/muse-spark-open": "none"
+   },
+   "judged": "none"
+  },
+  {
+   "start": 4102.3,
+   "end": 4103.3,
+   "label": "uncertain",
+   "judges": {
+    "~google/gemini-pro-latest": "none",
+    "thinkingmachines/inkling": "hi",
+    "meta/muse-spark-open": "error:JSONDecodeError"
+   },
+   "judged": null
+  }
+ ]
+}

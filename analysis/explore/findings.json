@@ -1,0 +1,475 @@
+{
+ "candidates": [
+  {
+   "key": "any_foreign",
+   "finding": "Share of films with at least 1 minute of non-English speech",
+   "touches": null,
+   "explore": 0.205,
+   "holdout": 0.234
+  },
+  {
+   "key": "over_10pct",
+   "finding": "Share of films with over 10% of labeled speech not in English",
+   "touches": null,
+   "explore": 0.097,
+   "holdout": 0.131
+  },
+  {
+   "key": "top10_concentration",
+   "finding": "Share of all non-English minutes held by the top 10% of films",
+   "touches": null,
+   "explore": 0.885,
+   "holdout": 0.845
+  },
+  {
+   "key": "one_scene",
+   "finding": "Median share of a film's non-English speech that falls in its single biggest scene (films with 1+ min)",
+   "touches": null,
+   "explore": 0.288,
+   "holdout": 0.271
+  },
+  {
+   "key": "scene_count",
+   "finding": "Median number of non-English scenes per film (films with 1+ min; windows under 60 s apart join)",
+   "touches": null,
+   "explore": 12.5,
+   "holdout": 16
+  },
+  {
+   "key": "first_third",
+   "finding": "Share of films (1+ min) with more non-English in the first third than the last third",
+   "touches": "H5",
+   "explore": 0.75,
+   "holdout": 0.732
+  },
+  {
+   "key": "listed_unheard",
+   "finding": "Share of IMDb-listed non-English languages heard for under 1 minute",
+   "touches": "H4a",
+   "explore": 0.79,
+   "holdout": 0.784
+  },
+  {
+   "key": "war_vs_rest",
+   "finding": "Films with 1+ min of non-English: War films minus all others (percentage points)",
+   "touches": null,
+   "explore": 38.208,
+   "holdout": 33.204
+  },
+  {
+   "key": "abroad_vs_us",
+   "finding": "Films with 1+ min of non-English: set partly outside the US minus set only in the US (percentage points)",
+   "touches": null,
+   "explore": 28.9,
+   "holdout": 37.027
+  },
+  {
+   "key": "any_foreign_en_original",
+   "finding": "Share of English-original films (TMDB) with at least 1 minute of non-English speech",
+   "touches": null,
+   "explore": 0.172,
+   "holdout": 0.199
+  },
+  {
+   "key": "abroad_still_english",
+   "finding": "Share of English-original films set partly outside the US with under 1 minute of non-English",
+   "touches": null,
+   "explore": 0.703,
+   "holdout": 0.619
+  },
+  {
+   "key": "abroad_vs_us_en_original",
+   "finding": "As abroad_vs_us, English-original films only (percentage points)",
+   "touches": null,
+   "explore": 23.805,
+   "holdout": 31.573
+  },
+  {
+   "key": "box_office_rho",
+   "finding": "Rank correlation of US box office with non-English share",
+   "touches": null,
+   "explore": -0.035,
+   "holdout": -0.145
+  },
+  {
+   "key": "winners_vs_rest",
+   "finding": "Films with 1+ min of non-English: winners minus other nominees (percentage points)",
+   "touches": null,
+   "explore": 18.242,
+   "holdout": 10.0
+  },
+  {
+   "key": "winners_vs_rest_en_original",
+   "finding": "As winners_vs_rest, English-original films only (percentage points)",
+   "touches": null,
+   "explore": 19.664,
+   "holdout": 15.728
+  },
+  {
+   "key": "quieter_foreign",
+   "finding": "Median dB difference, non-English minus English windows within a film (films with 5+ non-English windows)",
+   "touches": null,
+   "explore": 0.975,
+   "holdout": 0.4
+  },
+  {
+   "key": "bilingual_voices",
+   "finding": "Share of non-English speech spoken by voices also heard in English (10+ s) (films with 1+ min)",
+   "touches": null,
+   "explore": 0.124,
+   "holdout": 0.108
+  },
+  {
+   "key": "speech_coverage",
+   "finding": "Median measured speech as a share of English-subtitled time",
+   "touches": null,
+   "explore": 0.756,
+   "holdout": 0.785
+  },
+  {
+   "key": "uncertain_median",
+   "finding": "Median share of speech left uncertain after judges and hand labels",
+   "touches": null,
+   "explore": 0.002,
+   "holdout": 0.003
+  }
+ ],
+ "languages_explore": [
+  [
+   "ko",
+   80.7,
+   3,
+   [
+    "Parasite",
+    "Past Lives",
+    "Drive My Car"
+   ]
+  ],
+  [
+   "ja",
+   61.1,
+   6,
+   [
+    "Drive My Car",
+    "Marty Supreme",
+    "Lost in Translation"
+   ]
+  ],
+  [
+   "it",
+   57.4,
+   5,
+   [
+    "The Postman",
+    "The Godfather",
+    "Ford v Ferrari"
+   ]
+  ],
+  [
+   "sv",
+   55.4,
+   2,
+   [
+    "The Emigrants",
+    "Cries & Whispers"
+   ]
+  ],
+  [
+   "pt",
+   46.7,
+   1,
+   [
+    "I'm Still Here",
+    "Poor Things",
+    "The Shape of Water"
+   ]
+  ],
+  [
+   "ru",
+   27.0,
+   2,
+   [
+    "Anora",
+    "The Shape of Water",
+    "The Curious Case of Benjamin Button"
+   ]
+  ],
+  [
+   "no",
+   26.1,
+   1,
+   [
+    "Sentimental Value",
+    "The Emigrants"
+   ]
+  ],
+  [
+   "zh",
+   12.3,
+   2,
+   [
+    "Everything Everywhere All at Once",
+    "Drive My Car",
+    "The Martian"
+   ]
+  ],
+  [
+   "ar",
+   10.8,
+   3,
+   [
+    "Babel",
+    "The Hurt Locker",
+    "The English Patient"
+   ]
+  ],
+  [
+   "es",
+   10.6,
+   3,
+   [
+    "Babel",
+    "The Postman",
+    "One Battle After Another"
+   ]
+  ],
+  [
+   "fr",
+   9.8,
+   2,
+   [
+    "Poor Things",
+    "Elizabeth",
+    "The Wolf of Wall Street"
+   ]
+  ],
+  [
+   "de",
+   9.0,
+   3,
+   [
+    "T\u00e1r",
+    "The Pianist",
+    "The English Patient"
+   ]
+  ],
+  [
+   "so",
+   8.7,
+   1,
+   [
+    "Captain Phillips",
+    "The Mission"
+   ]
+  ],
+  [
+   "other:by-ear",
+   8.4,
+   1,
+   [
+    "Dances with Wolves",
+    "The Piano",
+    "Black Panther"
+   ]
+  ],
+  [
+   "hi",
+   6.3,
+   1,
+   [
+    "Lion",
+    "Zero Dark Thirty",
+    "Lost in Translation"
+   ]
+  ]
+ ],
+ "languages_holdout": [
+  [
+   "fr",
+   116.3,
+   9,
+   [
+    "Anatomy of a Fall",
+    "Amour",
+    "Inglourious Basterds"
+   ]
+  ],
+  [
+   "it",
+   93.8,
+   8,
+   [
+    "Life Is Beautiful",
+    "The Godfather Part II",
+    "Conclave"
+   ]
+  ],
+  [
+   "de",
+   93.6,
+   11,
+   [
+    "The Zone of Interest",
+    "Inglourious Basterds",
+    "All Quiet on the Western Front"
+   ]
+  ],
+  [
+   "es",
+   85.8,
+   7,
+   [
+    "Emilia P\u00e9rez",
+    "Roma",
+    "Traffic"
+   ]
+  ],
+  [
+   "pt",
+   60.7,
+   1,
+   [
+    "The Secret Agent",
+    "The Godfather Part II",
+    "Killers of the Flower Moon"
+   ]
+  ],
+  [
+   "zh",
+   31.2,
+   1,
+   [
+    "Crouching Tiger, Hidden Dragon",
+    "The Deer Hunter",
+    "Arrival"
+   ]
+  ],
+  [
+   "ja",
+   25.2,
+   1,
+   [
+    "Letters from Iwo Jima",
+    "Licorice Pizza",
+    "The Insider"
+   ]
+  ],
+  [
+   "ko",
+   23.4,
+   1,
+   [
+    "Minari"
+   ]
+  ],
+  [
+   "hi",
+   7.1,
+   1,
+   [
+    "Slumdog Millionaire",
+    "A Passage to India",
+    "Gandhi"
+   ]
+  ],
+  [
+   "hu",
+   7.1,
+   1,
+   [
+    "The Brutalist",
+    "Chicago"
+   ]
+  ],
+  [
+   "ru",
+   6.5,
+   1,
+   [
+    "Reds",
+    "Bridge of Spies",
+    "Julia"
+   ]
+  ],
+  [
+   "la",
+   3.9,
+   1,
+   [
+    "Conclave",
+    "The Godfather Part III",
+    "Dangerous Liaisons"
+   ]
+  ],
+  [
+   "fa",
+   3.7,
+   1,
+   [
+    "Argo",
+    "Crash"
+   ]
+  ],
+  [
+   "he",
+   3.7,
+   2,
+   [
+    "The Brutalist",
+    "Schindler's List",
+    "A Serious Man"
+   ]
+  ],
+  [
+   "ar",
+   3.1,
+   1,
+   [
+    "Munich",
+    "The Insider",
+    "The Exorcist"
+   ]
+  ]
+ ],
+ "surprises_explore": {
+  "near_zero_speech": [
+   [
+    "Cries & Whispers",
+    15.6
+   ],
+   [
+    "The Mission",
+    19.2
+   ],
+   [
+    "The Tree of Life",
+    9.7
+   ],
+   [
+    "Black Swan",
+    19.5
+   ],
+   [
+    "Dunkirk",
+    12.8
+   ]
+  ],
+  "low_coverage": [
+   [
+    "Hacksaw Ridge",
+    0.32
+   ],
+   [
+    "The Lord of the Rings: The Return of the King",
+    0.37
+   ]
+  ],
+  "unlisted_heard": [
+   [
+    "Dances with Wolves",
+    "other:by-ear",
+    6.2
+   ]
+  ]
+ }
+}
