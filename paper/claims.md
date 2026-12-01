@@ -157,6 +157,8 @@ Percentages are rounded from the fractions in the source.
 | under 1% vs 2-15% | | README opening paragraph and aligned table |
 | Life of Pi 6.8% / 4.0% | | README, the exception |
 | 24 of 25 | English-original | README Result row |
+| Decade bars: under 1% / 1-10% / over 10% of nominees, 1970s to 2020-25: 70/16/14, 72/26/2, 76/16/8, 75/11/15, 74/19/7, 60/16/24 (%) | short article: decades chart | `paper/article/chart_decades_bars.py` over the blog figures' `data.json` `films`; nominee counts and over-10% counts asserted against the H1 decade table |
+| 23 of 24 (short article: chart and text) | English-language films, split by the audio (measured share 50% or less) instead of TMDB | `paper/article/chart_scripts_dots.py` over the blog figures' `data.json` `scripts` (29 films); asserted in the script |
 | 26 of 29 | generous markers | README Result row "Also carry a speaker's marker" |
 | 101 of 110 | any non-English, aligned | `headline.rq6_selection.aligned_any_non_english` |
 | 40 of 70 | scripts marking any line | `headline.rq6_selection.script_marks_any_line` |
@@ -239,3 +241,16 @@ Percentages are rounded from the fractions in the source.
 - Verga 2024: abstract; the claim is limited to grading text.
 - Bleichenbacher 2008 (book): corpus size and years from the book's Table 3 as compiled in `lists/bleichenbacher.csv`. 2008a (article): abstract.
 - Cheng 2023: quote checked on the page, 2026-11-30.
+
+## Short article version (2026-11-30)
+
+| Number in the article | Source |
+|---|---|
+| 10 of the 14 nominees from 2020-25 over 10% are mostly in another language | `analysis/shares.csv`: 14 films from 2020-2025 with `non_english` > 0.10; 10 of them > 0.5 (`headline.mostly_non_english.per_year` 2020-2025: 1+1+1+3+2+2) |
+| English-language nominees (audio share 50% or less) over 10% non-English, by decade: 5/48, 1/50, 2/48, 4/51, 3/85, 4/48 (10%, 2%, 4%, 8%, 4%, 8%); 2020-25: Anora, Conclave, Everything Everywhere All at Once, The Brutalist; "about one in 12" | `analysis/shares.csv` `non_english`, grouped by release decade. Replaces the blog's TMDB-minus-two "5 of 49", which kept Past Lives (63% Korean) while dropping Minari and The Zone of Interest |
+| middle film of every decade under 0.3% non-English; "a few seconds" | `results.H1["all / main"].by_decade[].median` max 0.25%; 0.25% of the median 49.2 speech minutes is about 7 s |
+| Slumdog Millionaire "about a fifth" Hindi | `analysis/shares.csv` tt1010048 `non_english` 0.215 (Hindi 6.3 of 32.2 min); the blog's "a fifth to a third" is the pilot run's 18-32% |
+| 107 of the 117 clips heard as foreign | sum of `caught_not_english` / `heard_not_english` (row in How I counted above) |
+| about two thirds of the dialogue picked up against the subtitles | project notes: measured speech covers a median 69% of subtitled time (139 films) |
+| Every Academy member can vote for Best Picture | Wikipedia (2026), Academy Award for Best Picture (`paper/draft.md` cites it) |
+| Gravity no speech; Fellowship 228-minute extended cut | project notes, 2026-11-27 (rows in What broke above) |
