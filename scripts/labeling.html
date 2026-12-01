@@ -29,6 +29,7 @@
   .done { display: none; }
   .note { background: var(--chip); border-left: 3px solid var(--accent); padding: 10px 12px; border-radius: 4px; }
   .note:empty { display: none; }
+  .warn { border-left-color: var(--fg); font-weight: 600; margin: 0 0 20px; }
   .help { color: var(--muted); font-size: 14px; margin-top: 24px; }
 </style>
 </head>
@@ -36,6 +37,7 @@
 <main>
   <h1>Which language is this?</h1>
   <p class="lead">Listen, then pick. Clips are short and out of order. When in doubt, "Can't tell" is a fine answer.</p>
+  <p class="note warn" id="storage-warning" role="alert"></p>
   <div class="progress"><div id="bar"></div></div>
   <div class="count" id="count"></div>
   <section id="labeling">
@@ -61,7 +63,13 @@ let index = Math.max(0, ITEMS.findIndex(item => !labels[item.id]));
 if (ITEMS.every(item => labels[item.id])) index = ITEMS.length;
 const player = document.getElementById("player");
 
-function save() { try { localStorage.setItem(KEY, JSON.stringify(labels)); } catch (e) {} }
+// Blocked site data (and some private windows) make storage writes throw: say so before any work is lost.
+function warnNotSaving() {
+  document.getElementById("storage-warning").textContent = "Labels are NOT being saved in this window: this browser is blocking storage. "
+    + "Closing or reloading the page loses them. Open it in a normal window, or press Download labels before you close it.";
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(labels)); } catch (e) { warnNotSaving(); } }
+try { localStorage.setItem(KEY + "-probe", "1"); localStorage.removeItem(KEY + "-probe"); } catch (e) { warnNotSaving(); }
 
 function render() {
   const labeled = ITEMS.filter(item => labels[item.id]).length;
