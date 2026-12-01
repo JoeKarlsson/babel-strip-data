@@ -25,7 +25,7 @@ import numpy as np
 from babel_strip import RATE
 
 SPEAKER_MODEL = "speechbrain/spkrec-ecapa-voxceleb"
-SPEAKER_DISTANCE = 0.6  # cosine distance under which two voices join one cluster; provisional, redo from speakers.npy
+SPEAKER_DISTANCE = 0.6  # cosine distance under which two voices join one cluster; TODO(#1): untuned, recluster from speakers.npy
 
 
 def decode(path, channels=1):

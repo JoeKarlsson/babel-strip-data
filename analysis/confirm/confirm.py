@@ -23,7 +23,7 @@ from sanity import language_codes  # noqa: E402
 
 SEED = 20261129
 REPS = 10_000
-# Measured from a cut other than the nominated one (STATUS item 9, DECISIONS 2026-11-18 and 2026-11-23)
+# Measured from a cut other than the nominated one
 OTHER_CUT = {"tt0099674", "tt0172495", "tt0102138", "tt0067919", "tt0080009", "tt0067328", "tt0101414", "tt0076759"}
 SHARE_COLUMNS = {"main": "non_english", "low": "low", "high": "high", "local only": "local_non_english"}
 DECADES = [(1970, 1979), (1980, 1989), (1990, 1999), (2000, 2009), (2010, 2019), (2020, 2025)]
