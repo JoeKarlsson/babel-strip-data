@@ -51,7 +51,7 @@
   </section>
   <section class="done" id="done"><p>All clips labeled. Download the labels and tell Claude where the file is.</p></section>
   <div class="nav"><button id="download">Download labels</button></div>
-  <p class="help">Keys: 1–5 to pick, space to replay, ← to go back. Your answers are saved in this browser as you go.</p>
+  <p class="help">Keys: 1–5 to pick, space to replay, ← to go back.<span id="saved-note"> Your answers are saved in this browser as you go.</span></p>
 </main>
 <script>
 const ITEMS = /*ITEMS*/[];
@@ -67,6 +67,7 @@ const player = document.getElementById("player");
 function warnNotSaving() {
   document.getElementById("storage-warning").textContent = "Labels are NOT being saved in this window: this browser is blocking storage. "
     + "Closing or reloading the page loses them. Open it in a normal window, or press Download labels before you close it.";
+  document.getElementById("saved-note").hidden = true;
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(labels)); } catch (e) { warnNotSaving(); } }
 try { localStorage.setItem(KEY + "-probe", "1"); localStorage.removeItem(KEY + "-probe"); } catch (e) { warnNotSaving(); }
