@@ -282,6 +282,9 @@ def main():
             "status": "aligned" if aligned else "line count: " + (r.get("excluded") or f"only {matched:.0%} of lines matched after marking"),
             "lines_matched_after_marking": round(matched, 4),
             "dialogue_lines": n_lines, "marked_lines": sum(planned_langs.values()),
+            # marked lines no subtitle was aligned to: they add nothing to the share by screen time
+            "marked_lines_unmatched": sum(1 for i, c in marked.items() if c not in ("en", "sign") and r["seconds"][i] == 0)
+            if aligned else None,
             "sign_lines": sum(c == "sign" for c in marked.values()),
             "planned_share": planned_share(marked, n_lines, r["seconds"] if aligned else None),
             "planned_share_prose": planned_share(prose, n_lines, r["seconds"] if aligned else None),
